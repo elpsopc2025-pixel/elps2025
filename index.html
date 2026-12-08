@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Learning Private School OPC | Shaping Tomorrow's Leaders</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-800 antialiased">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-emerald-950 text-emerald-100 text-xs sm:text-sm py-2 px-4 text-center border-b border-emerald-900">
+        <span>🎓 Admissions are now open for the 2026–2027 Academic Year! </span>
+        <button onclick="openModal()" class="underline font-semibold text-amber-400 hover:text-amber-300 ml-1">Schedule a Campus Tour &rarr;</button>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-emerald-900 text-amber-400 border border-amber-400/40 rounded-lg flex items-center justify-center font-serif font-bold text-xl shadow-sm">
+                        E
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-xl text-emerald-950 block leading-none">ELPS</span>
+                        <span class="text-[11px] uppercase tracking-widest text-amber-700 font-semibold">EST.2025</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-emerald-900 transition">About Us</a>
+                    <a href="#academics" class="hover:text-emerald-900 transition">Academics</a>
+                    <a href="#admissions" class="hover:text-emerald-900 transition">Admissions</a>
+                    <a href="#campus" class="hover:text-emerald-900 transition">Campus Life</a>
+                    <a href="#leadership" class="hover:text-emerald-900 transition">Faculty & Staff</a>
+                    <a href="#contact" class="hover:text-emerald-900 transition">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center gap-4">
+                    <button onclick="openModal()" class="bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-sm font-semibold px-5 py-2.5 rounded-lg transition shadow-sm">
+                        Apply Now
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-stone-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">About Us</a>
+            <a href="#academics" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">Academics</a>
+            <a href="#admissions" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">Admissions</a>
+            <a href="#campus" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">Campus Life</a>
+            <a href="#leadership" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">Faculty & Staff</a>
+            <a href="#contact" class="block py-2 text-slate-700 font-medium hover:text-emerald-900">Contact</a>
+            <button onclick="openModal()" class="w-full mt-2 bg-emerald-900 text-amber-300 font-semibold py-2.5 rounded-lg">
+                Apply Now
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-emerald-950 text-white overflow-hidden">
+        <!-- Uploaded Campus Building Background Image -->
+        <div class="absolute inset-0 opacity-40 bg-[url('1.jpg')] bg-cover bg-center"></div>
+        <!-- Left-to-Right Gradient Overlay for Text Readability -->
+        <div class="absolute inset-0 bg-gradient-to-r from-emerald-950/95 via-emerald-950/75 to-emerald-950/25"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="max-w-3xl">
+                <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/40 text-base sm:text-xl lg:text-2xl font-bold uppercase tracking-wider px-5 py-2 rounded-full mb-4">
+    IN PARTNERSHIP WITH VICTORIOUS HOME SCHOOL
+</span>
+<h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-6">
+    EXCELLENT LEARNING PRIVATE SCHOOL OPC.
+</h1>
+                <p class="text-lg sm:text-xl text-emerald-100/90 mb-8 leading-relaxed">
+                    is a premier private educational institution dedicated to fostering academic excellence, critical thinking, and holistic student growth. Operating as a registered One Person Corporation, the school combines responsive leadership with a nurturing, learner-centered environment designed to equip students with the knowledge and values needed for lifelong success.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="openModal()" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold px-7 py-3.5 rounded-lg transition shadow-lg">
+                        Start Your Application
+                    </button>
+                    <a href="#academics" class="bg-white/10 hover:bg-white/20 border border-amber-300/30 text-white font-semibold px-7 py-3.5 rounded-lg transition">
+                        Explore Programs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics Bar -->
+    <section class="bg-white border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl sm:text-4xl font-serif font-bold text-emerald-900">12:1</div>
+                    <div class="text-sm text-slate-500 mt-1">Student-to-Faculty Ratio</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-serif font-bold text-emerald-900">99%</div>
+                    <div class="text-sm text-slate-500 mt-1">University Acceptance Rate</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-serif font-bold text-emerald-900">35+</div>
+                    <div class="text-sm text-slate-500 mt-1">Clubs & Varsity Sports</div>
+                </div>
+                <div>
+                    <div class="text-3xl sm:text-4xl font-serif font-bold text-emerald-900">25 Acres</div>
+                    <div class="text-sm text-slate-500 mt-1">Modern Green Campus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Why Choose ELPS</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-emerald-950 mt-2 mb-6">A Tradition of Innovation and Holistic Growth</h2>
+                <p class="text-slate-600 leading-relaxed mb-4">
+                   Founded in 2024, Excellent Learning Private School OPC (ELPS) nurtures independent thinkers in an inclusive, supportive environment. Our small class sizes ensure every student receives individualized guidance from dedicated educators.
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Beyond textbooks, students engage in hands-on robotics labs, performing arts, community leadership, and international exchange programs.
+                </p>
+                <ul class="space-y-3 text-slate-700 font-medium">
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 flex items-center justify-center text-xs font-bold">&#10003;</span>
+                        Internationally Recognized IB & AP Curriculum
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 flex items-center justify-center text-xs font-bold">&#10003;</span>
+                        State-of-the-Art Science, Arts & Athletic Facilities
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 flex items-center justify-center text-xs font-bold">&#10003;</span>
+                        Dedicated College & Career Counseling from Grade 9
+                    </li>
+                </ul>
+            </div>
+            <div class="relative">
+                <img src="K1,2.webp" alt="Students collaborating in library" class="rounded-2xl shadow-xl object-cover w-full h-[420px]">
+                <div class="absolute -bottom-6 -left-6 bg-emerald-900 text-white border-l-4 border-amber-400 p-6 rounded-xl shadow-lg hidden sm:block max-w-xs">
+                    <p class="font-serif italic text-lg">"ELPS gave our daughter and son the confidence to lead and a genuine love for learning."</p>
+                    <p class="text-xs text-amber-400 mt-2 font-semibold uppercase">— Parent of Class of 2024 Graduate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs (WITH PHOTO LIBRARY BUTTONS & TUTORIAL) -->
+    <section id="academics" class="py-20 bg-stone-100 border-y border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Academic Pathways</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Tailored Learning for Every Stage</h2>
+                <p class="text-slate-600 mt-3">Our curriculum evolves with your child, fostering curiosity in early years, specialized mastery in high school, and personalized tutorial support.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-stone-200 hover:border-amber-400 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">Ages 3–5</div>
+                        <h3 class="text-xl font-bold text-emerald-950 mb-3">Early Childhood</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">Play-based Montessori and Reggio-inspired discovery focusing on social skills, early literacy, and creativity.</p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-col gap-2.5">
+                        <span class="text-emerald-800 text-xs font-semibold uppercase tracking-wide">Pre-K & Kindergarten</span>
+                        <button onclick="openGallery('early')" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-xs font-semibold py-2.5 px-4 rounded-lg transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Photo Library
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-stone-200 hover:border-amber-400 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">Grades 1–6</div>
+                        <h3 class="text-xl font-bold text-emerald-950 mb-3">Elementary School</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">Strong foundations in mathematics, reading, coding, world languages, and inquiry-driven science projects.</p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-col gap-2.5">
+                        <span class="text-emerald-800 text-xs font-semibold uppercase tracking-wide">Elementary School</span>
+                        <button onclick="openGallery('elementary')" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-xs font-semibold py-2.5 px-4 rounded-lg transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Photo Library
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-stone-200 hover:border-amber-400 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">Grades 7-10</div>
+                        <h3 class="text-xl font-bold text-emerald-950 mb-3">Junior High School</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">Interdisciplinary learning, debate, robotics, leadership workshops, and personalized faculty advisory.</p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-col gap-2.5">
+                        <span class="text-emerald-800 text-xs font-semibold uppercase tracking-wide">Junior High Years</span>
+                        <button onclick="openGallery('middle')" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-xs font-semibold py-2.5 px-4 rounded-lg transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Photo Library
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-stone-200 hover:border-amber-400 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">Grades 11–12</div>
+                        <h3 class="text-xl font-bold text-emerald-950 mb-3">Senior High School</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">24 AP & IB Diploma courses, capstone research internships, and one-on-one university placement counseling.</p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-col gap-2.5">
+                        <span class="text-emerald-800 text-xs font-semibold uppercase tracking-wide">College Prep</span>
+                        <button onclick="openGallery('upper')" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-xs font-semibold py-2.5 px-4 rounded-lg transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Photo Library
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Tutorial Program -->
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-stone-200 hover:border-amber-400 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">All Grade Levels</div>
+                        <h3 class="text-xl font-bold text-emerald-950 mb-3">Tutorial Program</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">One-on-one and small-group academic coaching, homework assistance, reading enrichment, and exam preparation.</p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-col gap-2.5">
+                        <span class="text-emerald-800 text-xs font-semibold uppercase tracking-wide">Personalized Mentoring</span>
+                        <button onclick="openGallery('tutorial')" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-900 hover:bg-emerald-800 text-amber-300 border border-amber-400/30 text-xs font-semibold py-2.5 px-4 rounded-lg transition shadow-sm">
+                            <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Photo Library
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions & Tuition -->
+    <section id="admissions" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-3 gap-10">
+            <!-- Process -->
+            <div class="lg:col-span-2">
+                <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Admissions</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-emerald-950 mt-2 mb-6">Simple, Transparent Enrollment Process</h2>
+                <div class="grid sm:grid-cols-3 gap-6 mt-8">
+                    <div class="p-5 bg-white rounded-xl border border-stone-200">
+                        <div class="w-8 h-8 rounded-full bg-emerald-900 text-amber-400 font-bold flex items-center justify-center text-sm mb-4">1</div>
+                        <h4 class="font-bold text-emerald-950 mb-2">Inquire & Visit</h4>
+                        <p class="text-sm text-slate-600">Submit an online inquiry and tour our campus with an admissions counselor.</p>
+                    </div>
+                    <div class="p-5 bg-white rounded-xl border border-stone-200">
+                        <div class="w-8 h-8 rounded-full bg-emerald-900 text-amber-400 font-bold flex items-center justify-center text-sm mb-4">2</div>
+                        <h4 class="font-bold text-emerald-950 mb-2">Apply & Assess</h4>
+                        <p class="text-sm text-slate-600">Complete the application form, submit transcripts, and schedule a student shadow day.</p>
+                    </div>
+                    <div class="p-5 bg-white rounded-xl border border-stone-200">
+                        <div class="w-8 h-8 rounded-full bg-emerald-900 text-amber-400 font-bold flex items-center justify-center text-sm mb-4">3</div>
+                        <h4 class="font-bold text-emerald-950 mb-2">Welcome Offer</h4>
+                        <p class="text-sm text-slate-600">Receive your admission decision within 2 weeks and reserve your child's seat.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tuition Box -->
+            <div class="bg-emerald-950 text-white border border-amber-500/30 rounded-2xl p-8 flex flex-col justify-between shadow-lg">
+                <div>
+                   <h3 class="text-2xl font-bold text-amber-400 mb-2">Tuition</h3>
+<p class="text-emerald-200 text-sm mb-6">View current tuition rates and payment options for enrolled students.</p>
+                    <ul class="space-y-3 text-sm border-t border-emerald-800 pt-4">
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">Nursery 1&2</span>
+                            <span class="font-semibold text-amber-300">₱ 2,000 / Month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">k1</span>
+                            <span class="font-semibold text-amber-300">₱ 2,500 / Month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">k2</span>
+                            <span class="font-semibold text-amber-300">₱ 5,000 / Month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">Elementary (Gr. 1–6)</span>
+                            <span class="font-semibold text-amber-300">₱ 5,000 / Month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">Junior High School (Gr. 7–10)</span>
+                            <span class="font-semibold text-amber-300">₱ 5,000/ Month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="text-emerald-200">Senior High School (Gr. 11–12)</span>
+                            <span class="font-semibold text-amber-300">₱ 6,000 / Moth</span>
+                        </li>
+                    </ul>
+                </div>
+                <button onclick="openModal()" class="mt-8 w-full bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold py-3 rounded-lg transition shadow">
+                    Request Fee Brochure
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life Gallery -->
+    <section id="campus" class="py-20 bg-white border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
+                <div>
+                    <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Campus Life</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Beyond the Classroom</h2>
+                </div>
+                <p class="text-slate-600 text-sm max-w-md mt-3 sm:mt-0">From championship athletics to symphony orchestra and robotics competitions, students discover lifelong passions.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="group relative rounded-xl overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" alt="STEM & Robotics Lab" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent flex items-end p-6">
+                        <div>
+                            <h4 class="text-amber-300 font-bold text-lg">STEM & Robotics Innovation Lab</h4>
+                            <p class="text-emerald-100 text-xs">3D printing, AI coding, and national competitions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-xl overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Performing Arts" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent flex items-end p-6">
+                        <div>
+                            <h4 class="text-amber-300 font-bold text-lg">Fine & Performing Arts</h4>
+                            <p class="text-emerald-100 text-xs">500-seat auditorium, studio art, and chamber music</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-xl overflow-hidden h-72">
+                    <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=80" alt="Athletics" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent flex items-end p-6">
+                        <div>
+                            <h4 class="text-amber-300 font-bold text-lg">Championship Athletics</h4>
+                            <p class="text-emerald-100 text-xs">Indoor aquatic center, soccer fields, and track</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership, Faculty & Staff Organizational Chart (Last Page Section) -->
+    <section id="leadership" class="py-20 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Leadership & Team</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">School Heads, Faculty & Staff Chart</h2>
+                <p class="text-slate-600 mt-3">Meet the dedicated leadership, educators, and administrative team guiding every student at Excellent Learning Private School OPC.</p>
+            </div>
+
+            <!-- Tier 1: 4 School Heads -->
+            <div class="mb-6 text-center">
+                <span class="inline-block bg-emerald-900 text-amber-300 border border-amber-400/40 text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-sm">
+                    School Leadership (Heads)
+                </span>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Head 1 -->
+                <div class="bg-emerald-950 text-white border-2 border-amber-400 rounded-2xl p-6 text-center shadow-lg hover:-translate-y-1 transition duration-300">
+                    <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-2 border-amber-400 bg-emerald-900 mb-4 shadow-md">
+                        <img src="h2.jpg" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80'" alt="Head 1" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">SCHOOL DIRECTRESS</span>
+                    <h3 class="text-lg font-bold text-white mt-1">MARDEL G. LUMOC, LPT</h3>
+                    <!--<p class="text-emerald-200/80 text-xs mt-2">BS IN SECOUNDARY EDUCATION, MAJOR IN ENGLISH</p>-->
+                </div>
+
+                <!-- Head 2 -->
+                <div class="bg-emerald-950 text-white border-2 border-amber-400/80 rounded-2xl p-6 text-center shadow-lg hover:-translate-y-1 transition duration-300">
+                    <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-2 border-amber-400 bg-emerald-900 mb-4 shadow-md">
+                        <img src="h1.jpg" onerror="this.src='https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80'" alt="Head 2" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">VICE PRESIDENT</span>
+                    <h3 class="text-lg font-bold text-white mt-1">RODEL G. CAMUNGAO</h3>
+                    <!--<p class="text-emerald-200/80 text-xs mt-2">BS IN </p>-->
+                </div>
+
+                <!-- Head 3 -->
+                <div class="bg-emerald-950 text-white border-2 border-amber-400/80 rounded-2xl p-6 text-center shadow-lg hover:-translate-y-1 transition duration-300">
+                    <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-2 border-amber-400 bg-emerald-900 mb-4 shadow-md">
+                        <img src="h3.jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80'" alt="Head 3" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">CORPORATE SECRETARY</span>
+                    <h3 class="text-lg font-bold text-white mt-1">ARVIN REY R. BULOS</h3>
+                    <!--<p class="text-emerald-200/80 text-xs mt-2">BS IN AGRICULTURE AND REAL STATE STUDIES</p>-->
+                </div>
+
+                <!-- Head 4 -->
+                <div class="bg-emerald-950 text-white border-2 border-amber-400/80 rounded-2xl p-6 text-center shadow-lg hover:-translate-y-1 transition duration-300">
+                    <div class="w-24 h-24 mx-auto rounded-full overflow-hidden border-2 border-amber-400 bg-emerald-900 mb-4 shadow-md">
+                        <img src="h4.jpg" onerror="this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80'" alt="Head 4" class="w-full h-full object-cover">
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">OPERATING MANAGER</span>
+                    <h3 class="text-lg font-bold text-white mt-1">MARICAR L. BULOS</h3>
+                    <!--<p class="text-emerald-200/80 text-xs mt-2">BS IN SECOUNDARY EDUCATION</p>-->
+                </div>
+            </div>
+
+            <!-- Connector Line -->
+            <div class="flex flex-col items-center my-4">
+                <div class="w-0.5 h-8 bg-amber-500/70"></div>
+            </div>
+
+            <!-- Tier 2: 7 Teachers -->
+            <div class="bg-white rounded-2xl border border-stone-200 p-6 sm:p-8 shadow-sm mb-10">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-stone-200 pb-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Instructional Faculty</span>
+                        <h3 class="text-2xl font-bold text-emerald-950">Teaching Faculty (Teachers)</h3>
+                    </div>
+                    <span class="text-xs text-slate-500 mt-1 sm:mt-0">Dedicated Classroom & Subject Educators</span>
+                </div>
+
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                    <!-- Teacher 1 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t (5).jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80'" alt="Teacher 1" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">NURSERY 1 AND 2</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">YANA G. NICOLAS, LPT</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN ELEMENTARY EDUCATION</p>
+                    </div>
+
+                    <!-- Teacher 2 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t6.jpg" onerror="this.src='https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=400&q=80'" alt="Teacher 2" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">KINDER GARTEN 1</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">Miezen c. Calahatian</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN EARLY CHILDHOOD</p>
+                    </div>
+
+                    <!-- Teacher 3 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t (3).jpg" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80'" alt="Teacher 3" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">KINDER GARTEN 2</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">JERMA P. JOSON, LPT</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN ELEMENTARY EDUCATION</p>
+                    </div>
+
+                    <!-- Teacher 4 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t (4).jpg" onerror="this.src='https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80'" alt="Teacher 4" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">GRADE 1 - 3</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">MARJORIE G. MINOR</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN SECOUNDARY EDUCATION, MAJOR IN MATHEMATICS</p>
+                    </div>
+
+                    <!-- Teacher 5 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t (1).jpg" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80'" alt="Teacher 5" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">GRADE 5 - 6</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">ANSHERINA JOY G. VIERNES, LPT</h4>
+                        <p class="text-xs text-slate-500 mt-1">BACHELOR OF ARTS IN ENGLISH LANGUAGE STUDIES</p>
+                    </div>
+
+                    <!-- Teacher 6 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t (2).jpg" onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80'" alt="Teacher 6" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">GRADE 10</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">JOHN ANGELO L. MOLINA</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN SECOUNDARY EDUCATION, MAJOR IN FILIPINO</p>
+                    </div>
+
+                    <!-- Teacher 7 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-emerald-800 text-center hover:shadow-md transition">
+                        <div class="w-20 h-20 mx-auto rounded-full overflow-hidden border-2 border-emerald-800 bg-emerald-100 mb-3 shadow-sm">
+                            <img src="t.jpg" onerror="this.src='https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80'" alt="Teacher 7" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">SUBJECT TEACHER</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">MARLO E. GALLESTRE</h4>
+                        <p class="text-xs text-slate-500 mt-1">BS IN INFORMATION TECHNOLOGY, MAJOR IN WEB DEVELOPMENT AND MATHEMATICS STUDIES</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier 3: Administrative & Support Staff -->
+            <div class="bg-white rounded-2xl border border-stone-200 p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-stone-200 pb-4 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Campus Operations</span>
+                        <h3 class="text-2xl font-bold text-emerald-950">Administrative & Support Staff</h3>
+                    </div>
+                    <span class="text-xs text-slate-500 mt-1 sm:mt-0">Student Support & Daily Campus Care</span>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Staff 1 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-amber-500 text-center hover:shadow-md transition">
+                        <div class="w-16 h-16 mx-auto rounded-full overflow-hidden border-2 border-amber-500 bg-amber-100 mb-3 shadow-sm">
+                            <img src="s (3).jpg" onerror="this.src='https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80'" alt="Staff 1" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800">STAFF</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">CELESTE H. PASCUAL</h4>
+                        <p class="text-xs text-slate-500 mt-1">SCHOOL DIRECTRES ASSISTANT</p>
+                    </div>
+
+                    <!-- Staff 2 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-amber-500 text-center hover:shadow-md transition">
+                        <div class="w-16 h-16 mx-auto rounded-full overflow-hidden border-2 border-amber-500 bg-amber-100 mb-3 shadow-sm">
+                            <img src="s (2).jpg" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80'" alt="Staff 2" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800">STAFF</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">JADDIEAH DIMPLE F. LAUREL</h4>
+                        <p class="text-xs text-slate-500 mt-1">SCHOOL DIRECTRES ASSISTANT</p>
+                    </div>
+
+                    <!-- Staff 3 -->
+                    <div class="p-5 rounded-xl bg-stone-50 border border-stone-200 border-t-4 border-t-amber-500 text-center hover:shadow-md transition">
+                        <div class="w-16 h-16 mx-auto rounded-full overflow-hidden border-2 border-amber-500 bg-amber-100 mb-3 shadow-sm">
+                            <img src="s (1).jpg" onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80'" alt="Staff 3" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800">STAFF</span>
+                        <h4 class="font-bold text-emerald-950 text-base mt-0.5">ROSEMARIE B. TALAL</h4>
+                        <p class="text-xs text-slate-500 mt-1">SCHOOL DIRECTRES ASSISTANT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-emerald-950 text-emerald-200 pt-16 pb-10 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-emerald-900">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-9 h-9 bg-amber-500 text-emerald-950 rounded-lg flex items-center justify-center font-serif font-bold text-lg">E</div>
+                        <span class="font-serif font-bold text-xl text-white">EXCELLENT LEARNING PRIVATE SCHOOL OPC</span>
+                    </div>
+                    <p class="text-sm text-emerald-300/80 max-w-md leading-relaxed">
+                        Empowering students from Kindergarten through Grade 12 to achieve academic distinction, ethical leadership, and global citizenship.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-amber-400 font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-emerald-300/80">
+                        <li><a href="#about" class="hover:text-amber-300 transition">Mission & Leadership</a></li>
+                        <li><a href="#academics" class="hover:text-amber-300 transition">Academic Calendar</a></li>
+                        <li><a href="#admissions" class="hover:text-amber-300 transition">Tuition & Financial Aid</a></li>
+                        <li><a href="#leadership" class="hover:text-amber-300 transition">Faculty & Staff Chart</a></li>
+                        <li><a href="#" onclick="openModal(); return false;" class="hover:text-amber-300 transition">Parent Portal</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-amber-400 font-semibold mb-4">Contact Campus</h4>
+                    <ul class="space-y-2 text-sm text-emerald-300/80">
+                        <li><a href="https://www.facebook.com/profile.php?id=61557087035950" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition">ELPS FACEBOOK</a></li>
+                        <li>Excellent Learning Private School OPC</li>
+                        <li class="pt-2 text-white font-medium">+63 998 155 7049</li>
+                        <li>
+                            <a href="mailto:elpsopc2025@gmail.com?subject=ELPS%20Campus%20Inquiry" class="text-amber-300 underline hover:text-amber-200 transition">
+                                elpsopc2025@gmail.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-emerald-400/70">
+                <p>&copy; 2026 EXCELLENT LEARNING PRIVATE SCHOOL OPC. All rights reserved.</p>
+                <div class="flex gap-6 mt-4 sm:mt-0">
+                    <a href="#" class="hover:text-amber-300">Developer: Marlo E. Gallestre</a>
+                    <a href="#" class="hover:text-amber-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-amber-300">Non-Discrimination Policy</a>
+                    <a href="#" class="hover:text-amber-300">Accreditation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Academic Photo Library Modal -->
+    <div id="gallery-modal" class="fixed inset-0 z-50 hidden bg-emerald-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white border-t-4 border-amber-500 rounded-2xl max-w-4xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeGallery()" class="absolute top-4 right-4 text-slate-400 hover:text-emerald-900 text-2xl leading-none">&times;</button>
+            
+            <div class="mb-5">
+                <span id="gallery-badge" class="text-xs font-bold uppercase tracking-wider text-amber-700">Ages 3–5</span>
+                <h3 id="gallery-title" class="text-2xl sm:text-3xl font-bold text-emerald-950">Early Childhood Photo Library</h3>
+                <p id="gallery-desc" class="text-sm text-slate-600 mt-1">Explore classrooms, activities, and student life in our Early Childhood program.</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap gap-2 mb-6 border-b border-stone-200 pb-4">
+                <button onclick="openGallery('early')" id="tab-early" class="gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition">Early Childhood</button>
+                <button onclick="openGallery('elementary')" id="tab-elementary" class="gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition">Elementary School</button>
+                <button onclick="openGallery('middle')" id="tab-middle" class="gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition">Junior High School</button>
+                <button onclick="openGallery('upper')" id="tab-upper" class="gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition">Senior High School</button>
+                <button onclick="openGallery('tutorial')" id="tab-tutorial" class="gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition">Tutorial Program</button>
+            </div>
+
+            <!-- Portrait Photo Grid -->
+            <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-stone-200 flex justify-between items-center">
+                <span class="text-xs text-slate-500">Want to see our facilities in person?</span>
+                <div class="flex gap-3">
+                    <button onclick="closeGallery(); openModal();" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 text-xs font-bold px-4 py-2 rounded-lg transition">Book a Campus Tour</button>
+                    <button onclick="closeGallery()" class="bg-emerald-900 text-amber-300 text-xs font-semibold px-4 py-2 rounded-lg">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admission Inquiry Modal (Connected to Google Sheets) -->
+    <div id="inquiry-modal" class="fixed inset-0 z-50 hidden bg-emerald-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white border-t-4 border-amber-500 rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-emerald-900 text-2xl leading-none">&times;</button>
+            <h3 class="text-2xl font-bold text-emerald-950 mb-1">Admissions Inquiry</h3>
+            <p class="text-sm text-slate-500 mb-6">Complete the form below and our admissions team will reach out within 24 hours.</p>
+            
+            <form id="admission-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Parent / Guardian Name</label>
+                    <input type="text" name="Parent_Guardian_Name" required placeholder="Parent Name" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Parent / Guardian Email Address</label>
+                    <input type="email" id="parent-email-input" name="Email_Address" required placeholder="parent@gmail.com" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div class="col-span-2">
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Name of Child / Student</label>
+                        <input type="text" name="Child_Name" required placeholder="Juan Dela Cruz" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Age</label>
+                        <input type="number" name="Child_Age" min="2" max="25" required placeholder="6" class="w-full border border-stone-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Student Grade</label>
+                        <select name="Student_Grade" class="w-full border border-stone-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                            <option value="Nursery 1">Nursery 1</option>
+                            <option value="Nursery 2">Nursery 2</option>
+                            <option value="K1">K1</option>
+                            <option value="K2">K2</option>
+                            <option value="Grade 1">Grade 1</option>
+                            <option value="Grade 2">Grade 2</option>
+                            <option value="Grade 3">Grade 3</option>
+                            <option value="Grade 4">Grade 4</option>
+                            <option value="Grade 5">Grade 5</option>
+                            <option value="Grade 6">Grade 6</option>
+                            <option value="Grade 7">Grade 7</option>
+                            <option value="Grade 8">Grade 8</option>
+                            <option value="Grade 9">Grade 9</option>
+                            <option value="Grade 10">Grade 10</option>
+                            <option value="Grade 11">Grade 11</option>
+                            <option value="Grade 12">Grade 12</option>
+                            <option value="Tutorial Program">Tutorial Program</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Entry Term</label>
+                        <select name="Entry_Term" class="w-full border border-stone-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-emerald-700">
+                            <option value="Term 1">Term 1</option>
+                            <option value="Term 2">Term 2</option>
+                            <option value="Term 3">Term 3</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" id="submit-btn" class="w-full bg-emerald-900 hover:bg-emerald-800 text-amber-300 font-semibold py-3 rounded-lg transition mt-2">
+                    Submit Inquiry
+                </button>
+            </form>
+
+            <!-- Success Message -->
+            <div id="form-success" class="hidden text-center py-6">
+                <div class="w-12 h-12 bg-amber-100 text-amber-700 border border-amber-300 rounded-full flex items-center justify-center mx-auto mb-3 text-xl font-bold">&#10003;</div>
+                <h4 class="text-lg font-bold text-emerald-950">Thank You!</h4>
+                <p class="text-sm text-slate-600 mt-1">Your inquiry has been saved. Our admissions team will contact you shortly.</p>
+                <button onclick="closeModal()" class="mt-5 bg-emerald-900 text-amber-300 text-sm font-semibold px-5 py-2 rounded-lg">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Admission Modal controls
+        const modal = document.getElementById('inquiry-modal');
+        const form = document.getElementById('admission-form');
+        const successMsg = document.getElementById('form-success');
+
+        function openModal() {
+            form.classList.remove('hidden');
+            successMsg.classList.add('hidden');
+            form.reset();
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // Submit form directly to Google Sheets (Sheet1) via Google Apps Script
+        async function handleFormSubmit(e) {
+            e.preventDefault();
+
+            const submitBtn = document.getElementById('submit-btn');
+            const originalBtnText = submitBtn ? submitBtn.innerText : 'Submit Inquiry';
+
+            const rawFormData = new FormData(form);
+            const parentName = (rawFormData.get('Parent_Guardian_Name') || '').trim();
+            const parentEmail = (rawFormData.get('Email_Address') || '').trim().toLowerCase();
+            const childName = (rawFormData.get('Child_Name') || '').trim();
+            const childAge = (rawFormData.get('Child_Age') || '').trim();
+            const studentGrade = rawFormData.get('Student_Grade') || '';
+            const entryTerm = rawFormData.get('Entry_Term') || '';
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+            if (!emailPattern.test(parentEmail)) {
+                alert('Pakilagay ang valid na Parent / Guardian Email Address (hal. parent@gmail.com).');
+                document.getElementById('parent-email-input').focus();
+                return;
+            }
+
+            if (submitBtn) {
+                submitBtn.innerText = 'Saving Inquiry...';
+                submitBtn.disabled = true;
+            }
+
+            const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxba0ScrZz-in9nJQEutPIu8YRBiHa764_r9gOZwxXj1UDacGucKx8qL3kD4QgZ-yiU/exec';
+
+            const payload = new URLSearchParams();
+            payload.append('Parent_Guardian_Name', parentName);
+            payload.append('Email_Address', parentEmail);
+            payload.append('Child_Name', childName);
+            payload.append('Child_Age', childAge);
+            payload.append('Student_Grade', studentGrade);
+            payload.append('Entry_Term', entryTerm);
+            payload.append('Status', 'New Inquiry');
+
+            try {
+                await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    body: payload,
+                    mode: 'no-cors'
+                });
+
+                form.classList.add('hidden');
+                successMsg.classList.remove('hidden');
+                form.reset();
+            } catch (error) {
+                console.error('Submission error:', error);
+                alert('Hindi ma-send ang inquiry. Pakicheck ang iyong internet connection.');
+            } finally {
+                if (submitBtn) {
+                    submitBtn.innerText = originalBtnText;
+                    submitBtn.disabled = false;
+                }
+            }
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Academic Photo Library Data & Controls
+        const galleryData = {
+            early: {
+                badge: 'Ages 3–5 • Pre-K & Kindergarten',
+                title: 'Early Childhood Photo Library',
+                desc: 'Bright Montessori classrooms, sensory play studios, and outdoor discovery gardens.',
+                photos: [
+                    { img: 'n (1).jpg', caption: 'N1 , N2' },
+                    { img: 'n (2).jpg', caption: 'N1 , N2'},
+                    { img: 'n (3).jpg', caption: 'N1 , N2'},
+                    { img: 'n (4).jpg', caption: 'N1 , N2' },
+                    { img: 'n (5).jpg', caption: 'N1 , N2'},
+                    { img: 'n (6).jpg', caption: 'N1 , N2'},
+                    { img: 'n (7).jpg', caption: 'N1 , N2' },
+                    { img: 'K (1).jpg', caption: 'K1 , K2' },
+                    { img: 'K (2).jpg', caption: 'K1 , K2' },
+                    { img: 'K (3).jpg', caption: 'K1 , K2' },
+                    { img: 'K (4).jpg', caption: 'K1 , K2' },
+                    { img: 'K (5).jpg', caption: 'K1 , K2' },
+                    { img: 'K (6).jpg', caption: 'K1 , K2' },
+                    { img: 'K (7).jpg', caption: 'K1 , K2' },
+                    { img: 'K (8).jpg', caption:'K1 , K2' },
+                    { img: 'K (9).jpg', caption: 'K1 , K2' },
+                    { img: 'K (11).jpg', caption:'K1 , K2'  },
+                    { img: 'K (12).jpg', caption: 'K1 , K2' },
+                    { img: 'K (13).jpg', caption: 'K1 , K2' }
+                ]
+            },
+            elementary: {
+                badge: 'Grades 1–6 • Lower School',
+                title: 'Elementary School Photo Library',
+                desc: 'Collaborative classrooms, beginner coding labs, and interactive science exploration.',
+                photos: [
+                    { img: 'g1-g6 (1).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (2).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (3).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (4).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (5).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (6).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (7).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (8).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (9).jpg', caption: 'Grades 1-6'  },
+                    { img: 'g1-g6 (10).jpg', caption: 'Grades 1-6'  }
+                ]
+            },
+            middle: {
+                badge: 'Grades 7-10 • Middle Years',
+                title: 'Junior High School Photo Library',
+                desc: 'Robotics engineering, debate tournaments, orchestra, and collaborative team projects.',
+                photos: [
+                    { img: 'j (1).jpg', caption: 'Grades 7-10' },
+                    { img: 'j (2).jpg', caption: 'Grades 7-10'  },
+                    { img: 'j (3).jpg', caption: 'Grades 7-10'  },
+                    { img: 'j (4).jpg', caption: 'Grades 7-10'  }
+                ]
+            },
+            upper: {
+                badge: 'Grades 11–12 • College Prep',
+                title: 'Senior High School Photo Library',
+                desc: 'AP & IB research laboratories, seminar discussions, and university counseling.',
+                photos: [
+                    { img: 'upper-1.jpg', caption: 'COMING SOON' },
+                    { img: 'upper-2.jpg', caption: 'COMING SOON' },
+                    { img: 'upper-3.jpg', caption: 'COMING SOON'},
+                    { img: 'upper-4.jpg', caption: 'COMING SOON'}
+                ]
+            },
+            tutorial: {
+                badge: 'All Grade Levels • Personalized Mentoring',
+                title: 'Tutorial Program Photo Library',
+                desc: 'Individualized academic coaching, reading enrichment, homework support, and study sessions.',
+                photos: [
+                    { img: 't (1).jpg', caption: 'Tutorial' },
+                    { img: 't (2).jpg', caption: 'Tutorial'  },
+                    { img: 't (3).jpg', caption: 'Tutorial'  },
+                    { img: 't (4).jpg', caption: 'Tutorial'  },
+                    { img: 't (5).jpg', caption: 'Tutorial' },
+                    { img: 't (6).jpg', caption: 'Tutorial'  },
+                    { img: 't (7).jpg', caption: 'Tutorial'  },
+                    { img: 't (8).jpg', caption: 'Tutorial'  },
+                    { img: 't (9).jpg', caption: 'Tutorial' },
+                    { img: 't (10).jpg', caption: 'Tutorial'  },
+                    { img: 't (11).jpg', caption: 'Tutorial'  },
+                    { img: 't (12).jpg', caption: 'Tutorial'  },
+                    { img: 't (13).jpg', caption: 'Tutorial' },
+                    { img: 't (14).jpg', caption: 'Tutorial'  },
+                    { img: 't (15).jpg', caption: 'Tutorial'  },
+                    { img: 't (16).jpg', caption: 'Tutorial'  },
+                    { img: 't (17).jpg', caption: 'Tutorial' },
+                    { img: 't (18).jpg', caption: 'Tutorial'  },
+                    { img: 't (19).jpg', caption: 'Tutorial'  },
+                    { img: 't (20).jpg', caption: 'Tutorial'  },
+                    { img: 'K (10).jpg', caption: 'Tutorial' },
+                    { img: 't (21).jpg', caption: 'Tutorial'  }
+                ]
+            }
+        };
+
+        const galleryModal = document.getElementById('gallery-modal');
+
+        function openGallery(level) {
+            const data = galleryData[level];
+            document.getElementById('gallery-badge').textContent = data.badge;
+            document.getElementById('gallery-title').textContent = data.title;
+            document.getElementById('gallery-desc').textContent = data.desc;
+
+            // Update active tab styling
+            document.querySelectorAll('.gallery-tab').forEach(tab => {
+                tab.className = 'gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition bg-stone-100 text-slate-600 hover:bg-stone-200';
+            });
+            const activeTab = document.getElementById('tab-' + level);
+            activeTab.className = 'gallery-tab px-3.5 py-1.5 rounded-full text-xs font-semibold transition bg-emerald-900 text-amber-300 shadow-sm';
+
+            // Populate portrait images (3:4 aspect ratio)
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = data.photos.map(photo => `
+                <div class="group relative rounded-xl overflow-hidden border border-stone-200 aspect-[3/4] bg-stone-100">
+                    <img src="${photo.img}" alt="${photo.caption}" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-transparent to-transparent flex items-end p-4">
+                        <span class="text-amber-300 text-xs font-semibold">${photo.caption}</span>
+                    </div>
+                </div>
+            `).join('');
+
+            galleryModal.classList.remove('hidden');
+        }
+
+        function closeGallery() {
+            galleryModal.classList.add('hidden');
+        }
+
+        galleryModal.addEventListener('click', (e) => {
+            if (e.target === galleryModal) closeGallery();
+        });
+    </script>
+</body>
+</html>
